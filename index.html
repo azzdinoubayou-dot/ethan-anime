@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ETHAN ANIME</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090914;color:white;font-family:Arial}
+header{background:#151525;padding:22px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{color:#a879ff;font-size:27px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:10px}
+.hero{padding:100px 8%;background:linear-gradient(110deg,#100d25,#29144c)}
+h1{font-size:48px}
+h1 span{color:#ae83ff}
+p{color:#bbb;line-height:1.8}
+button{background:#8956ed;color:white;border:0;padding:13px 25px;border-radius:8px;cursor:pointer}
+section{padding:40px 7%}
+h2{border-right:4px solid #a879ff;padding-right:12px}
+input{padding:13px;background:#1b1b2b;color:white;border:1px solid #444;border-radius:8px;width:100%;margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}
+.card{background:#191927;border-radius:12px;overflow:hidden}
+.card img{width:100%;height:240px;object-fit:cover}
+.card div{padding:14px}
+.tag{color:#bd9aff}
+footer{text-align:center;padding:30px;background:#151525;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ETHAN ANIME</div>
+<nav><a href="#home">الرئيسية</a><a href="#anime">الأنمي</a><a href="#manga">المانجا</a></nav>
+</header>
+<div class="hero" id="home">
+<h1>عالم <span>ETHAN</span> ينتظرك!</h1>
+<p>اكتشف عالماً مليئاً بالمغامرات والقتالات والشخصيات الأسطورية.</p>
+<a href="#anime"><button>اكتشف الآن</button></a>
+</div>
+<section id="anime">
+<h2>🔥 أشهر الأنميات</h2>
+<input id="s1" placeholder="ابحث عن أنمي..." oninput="search('g1','s1')">
+<div class="grid" id="g1">
+<div class="card"><img src="https://placehold.co/400x500/24143c/ffffff?text=Shadow+Warriors"><div><h3>Shadow Warriors</h3><p>محارب غامض ينطلق في مغامرة عظيمة.</p><span class="tag">أكشن</span></div></div>
+<div class="card"><img src="https://placehold.co/400x500/172b48/ffffff?text=Crystal+Kingdom"><div><h3>Crystal Kingdom</h3><p>رحلة إلى مملكة الأسرار.</p><span class="tag">مغامرة</span></div></div>
+<div class="card"><img src="https://placehold.co/400x500/321629/ffffff?text=Dark+Legend"><div><h3>Dark Legend</h3><p>قوى غامضة تهدد العالم.</p><span class="tag">خيال</span></div></div>
+</div>
+</section>
+<section id="manga">
+<h2>📚 عالم المانجا</h2>
+<input id="s2" placeholder="ابحث عن مانجا..." oninput="search('g2','s2')">
+<div class="grid" id="g2">
+<div class="card"><img src="https://placehold.co/400x500/301b35/ffffff?text=Iron+Heart"><div><h3>Iron Heart</h3><p>محارب يبحث عن القوة الحقيقية.</p><span class="tag">أكشن</span></div></div>
+<div class="card"><img src="https://placehold.co/400x500/163b42/ffffff?text=Lost+World"><div><h3>Lost World</h3><p>أسرار عالم مجهول.</p><span class="tag">مغامرة</span></div></div>
+<div class="card"><img src="https://placehold.co/400x500/25204b/ffffff?text=Eternal+Soul"><div><h3>Eternal Soul</h3><p>قصة أرواح وقوى خارقة.</p><span class="tag">خيال</span></div></div>
+</div>
+</section>
+<footer>© 2026 ETHAN ANIME - جميع الحقوق محفوظة</footer>
+<script>
+function search(grid,input){
+let q=document.getElementById(input).value.toLowerCase();
+document.querySelectorAll('#'+grid+' .card').forEach(c=>{
+c.style.display=c.innerText.toLowerCase().includes(q)?'':'none';
+});
+}
+</script>
+</body>
+</html>
